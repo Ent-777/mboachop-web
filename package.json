@@ -1,0 +1,25 @@
+{
+  "name": "mboachop-web",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "vite",
+    "build": "tsc --noEmit && vite build",
+    "preview": "vite preview",
+    "typecheck": "tsc --noEmit",
+    "test": "vitest run",
+    "ssr": "node scripts/ssr.ts"
+  },
+  "devDependencies": {
+    "@testing-library/dom": "9.3.4",
+    "@testing-library/jest-dom": "6.4.2",
+    "@testing-library/user-event": "14.5.2",
+    "@types/node": "16.18.126",
+    "cross-fetch": "3.1.8",
+    "jsdom": "22.1.0",
+    "typescript": "5.4.5",
+    "vite": "4.5.14",
+    "vitest": "0.34.6"
+  }
+}
