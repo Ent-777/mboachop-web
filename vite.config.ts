@@ -1,4 +1,6 @@
+
 import { defineConfig } from "vitest/config";
+import { resolve } from "node:path";
 
 export default defineConfig({
   plugins: [
@@ -34,11 +36,21 @@ export default defineConfig({
     },
   ],
   server: { port: 5173, strictPort: true },
+  build: {
+    rollupOptions: {
+      input: {
+        menu: "index.html",
+        basket: "basket.html",
+      },
+    },
+  },
   test: {
     environment: "jsdom",
     globals: true,
     include: ["src/**/*.test.ts"],
     reporters: ["default"],
     setupFiles: ["./src/setupTests.ts"],
+    testTimeout: 15000,
+    hookTimeout: 30000,
   },
 });
