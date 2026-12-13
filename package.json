@@ -15,11 +15,14 @@
     "@testing-library/dom": "9.3.4",
     "@testing-library/jest-dom": "6.4.2",
     "@testing-library/user-event": "14.5.2",
-    "@types/node": "16.18.126",
+    "@types/node": "20.12.7",
     "cross-fetch": "3.1.8",
     "jsdom": "22.1.0",
-    "typescript": "5.4.5",
+    "typescript": "5.9.3",
     "vite": "4.5.14",
     "vitest": "0.34.6"
+  },
+  "dependencies": {
+    "zod": "4.6.7"
   }
 }
